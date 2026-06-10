@@ -1,1 +1,1 @@
-# brain-tumour-detection-system
+# brain-Tumour-dtection-Classification
